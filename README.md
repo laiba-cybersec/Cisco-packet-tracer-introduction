@@ -1,5 +1,9 @@
 # Cisco Networking Academy 
 # Cisco-Packet-Tracer-Introduction
+
+**This introduction course covers separate modules and is completed after passing the combined final assessment, which awards the badge**.
+
+
 ## Course 1: Getting started with Cisco Packet Tracer
 **Grade:** 80/100
 <img width="1366" height="768" alt="Screenshot (94)" src="https://github.com/user-attachments/assets/121ae676-9371-4deb-913b-8dfe7596483a" />
