@@ -46,3 +46,34 @@ In this short course: I learned how to design and explore smart IoT environments
 ### Certificate
 <img width="1366" height="768" alt="Screenshot (123)" src="https://github.com/user-attachments/assets/8c7075c4-1bdc-4ca9-b1ab-356779077308" />
 
+# Cisco Packet Tracer — Combined Final Exam & Course Portfolio
+
+Portfolio repository documenting my **Cisco Packet Tracer** final exam and the three integrated courses covered in that assessment across **Logical/Physical workspaces**, **LAN/WAN routing**, and **IoT automation**.
+
+## Exam & Course Overview
+
+| Track / Assessment | Focus Area | Reported Score |
+| :--- | :--- | :--- |
+| **Course 1: Introduction to Cisco Packet Tracer** | Workspaces, `.pkt`/`.pka` files, IP basics, `ping`/PDU, CLI/GUI | 80 / 100 |
+| **Course 2: Exploring Networks with Cisco Packet Tracer** | Home & small business topologies, wireless, routing, simulation | 100 / 100 |
+| **Course 3: Internet of Things with Cisco Packet Tracer (IoT)** | Sensors, actuators, automation rules, endpoint connectivity | 100 / 100 |
+| **Combined Final Exam** | End-to-end topology design, verification & troubleshooting | **Completed** |
+
+## Core Competencies Demonstrated
+- **Workspace & File Operations:** Navigating Logical and Physical views, managing `.pkt` and `.pka` project files, and organizing multi-device labs.
+- **Addressing & Connectivity:** Assigning IP addresses, verifying reachability with `ping` and simple PDUs, and inspecting packet travel in Simulation Mode.
+- **Switching, Routing & Wireless:** Connecting PCs, laptops, wireless endpoints, switches, and routers across home and small-business networks.
+- **IoT Systems & Logic:** Integrating sensors, actuators, and smart devices with automation rules and validating telemetry/data flow.
+- **MIS & GRC Relevance:** Builds practical network literacy that supports IT infrastructure governance, change verification, and security audits.
+- **Final Exam Certificate:** Verified completion certificates for Courses 1, 2, and 3 are attached in this repository as evidence for the combined Cisco Packet Tracer final exam.
+<img width="1366" height="768" alt="Screenshot (224)" src="https://github.com/user-attachments/assets/856091e6-8f00-471c-9e78-a583a876ad22" />
+
+
+## Exam Flow Architecture
+
+```mermaid
+flowchart LR
+    C1["Course 1<br/>Workspace, IP & CLI<br/>80/100"] --> EXAM["Combined Final Exam<br/>Design, Simulation & Verification"]
+    C2["Course 2<br/>LAN, Wireless & Routing<br/>100/100"] --> EXAM
+    C3["Course 3<br/>IoT Sensors & Rules<br/>100/100"] --> EXAM
+    EXAM --> OUT["Portfolio Outcome<br/>Hands-on Networking & MIS Readiness"]
